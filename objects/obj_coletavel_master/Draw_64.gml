@@ -1,0 +1,5 @@
+draw_sprite_ext(spr_icone_peixe, 0, x + 40, y, 2.5, 2.5, 0, c_white, 1)
+draw_set_font(fnt_pontos)
+draw_set_halign(0)
+draw_set_valign(1)
+draw_text(x + 75, y, global.coletavel)

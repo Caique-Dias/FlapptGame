@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"variaveis",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"variaveis",
+  "parent":{
+    "name":"Script",
+    "path":"folders/Script.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

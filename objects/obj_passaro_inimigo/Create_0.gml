@@ -1,0 +1,1 @@
+spd = 3 + (global.points * 0.01)
