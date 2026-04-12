@@ -1,0 +1,9 @@
+unidade = 0
+dezena = 0
+centena = 0
+milhar = 0
+//made_dezena = false
+//made_unidade = false
+timer = 50
+timer_max = 60
+offset = 0

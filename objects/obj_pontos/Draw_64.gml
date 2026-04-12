@@ -31,7 +31,7 @@ draw_set_halign(-1)
 //}
 
 
-draw_sprite_ext(spr_numero, centena, (_meio - 14) + offset, y + 10, 2, 2, 0, c_white, 1)
+
 
 
 if(global.points > 9 && global.points < 99){
@@ -40,12 +40,15 @@ if(global.points > 9 && global.points < 99){
 	offset = 33
 }
 
+draw_sprite_ext(spr_numero, centena, (_meio - 14) + offset, y + 15, 2, 2, 0, c_white, 1)
+
+
 if(global.points > 9){
-	draw_sprite_ext(spr_numero, dezena, (_meio - 47) + offset, y + 10, 2, 2, 0,c_white, 1)		
+	draw_sprite_ext(spr_numero, dezena, (_meio - 47) + offset, y + 15, 2, 2, 0,c_white, 1)		
 }
 
 if(global.points > 99){
-	draw_sprite_ext(spr_numero, unidade, (_meio - 80) + offset , y + 10, 2, 2, 0, c_white, 1)		
+	draw_sprite_ext(spr_numero, unidade, (_meio - 80) + offset , y + 15, 2, 2, 0, c_white, 1)		
 }
 
 

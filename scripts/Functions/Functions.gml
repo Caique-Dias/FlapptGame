@@ -8,4 +8,7 @@ function game_over(){
 	layer_hspeed("bg_reflexo_lua", 0);
 	layer_hspeed("bg_detalhe_agua", 0);
 	global.alive = false
+	with(obj_manager){
+		alarm[0] = 60
+	}
 }

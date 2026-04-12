@@ -9,8 +9,8 @@
   "name":"obj_spawner",
   "overriddenProperties":[],
   "parent":{
-    "name":"Mananger",
-    "path":"folders/Objects/Mananger.yy",
+    "name":"rm_jogo",
+    "path":"folders/Objects/Mananger/rm_jogo.yy",
   },
   "parentObjectId":null,
   "persistent":false,

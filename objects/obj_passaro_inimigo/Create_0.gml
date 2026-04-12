@@ -1,1 +1,1 @@
-spd = 3 + (global.points * 0.01)
+spd = 3 + (global.points * global.game_speed)

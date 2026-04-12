@@ -1,6 +1,7 @@
 spawn_timer--;
 
 
+
 if (spawn_timer <= 0)
 {
     // gerar obstáculo
