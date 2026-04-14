@@ -16,5 +16,6 @@ var space = keyboard_check(vk_space)
 if(!global.alive && global.can_reset && space){
 	global.alive = true
 	global.points = 0
+	
 	game_restart()	
 }

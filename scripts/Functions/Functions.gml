@@ -8,6 +8,10 @@ function game_over(){
 	layer_hspeed("bg_reflexo_lua", 0);
 	layer_hspeed("bg_detalhe_agua", 0);
 	global.alive = false
+	if(global.points >= global.highscore){
+		global.highscore = global.points	
+	}
+	
 	with(obj_manager){
 		alarm[0] = 60
 	}

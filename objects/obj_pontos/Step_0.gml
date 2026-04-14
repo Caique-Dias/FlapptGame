@@ -9,11 +9,6 @@ if (timer >= 0){
 	timer = timer_max
 }
 
-//HighScore
-if(global.points >= global.highscore){
-	global.highscore = global.points	
-}
-
 //Mexendo nas unidades.
 if(centena > 9){
 	dezena ++
