@@ -1,4 +1,10 @@
-sprite_index = global.skin[global.skin_atual]
+if (global.skin[global.skin_atual][2]){
+	
+	sprite_index = global.skin[global.skin_atual][0]
+	
+} else {
+	sprite_index = sprite_index	
+}
 
 vspd = 0
 hspd = 0

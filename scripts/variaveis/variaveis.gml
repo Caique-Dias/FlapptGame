@@ -7,10 +7,14 @@ global.x_start = 0;
 global.y_start = 0;
 global.can_reset = false;
 global.skin = [	
-	spr_passaro_01,
-	spr_passaro_02, 
-	spr_passaro_03
+	[spr_passaro_01, 0, true],
+	[spr_passaro_02, 25, false],
+	[spr_passaro_03, 40, false]
 	
 	];
 	
 global.skin_atual = 0;
+
+
+global.preview_x = 0
+global.target_x = 0

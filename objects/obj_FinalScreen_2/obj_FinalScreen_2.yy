@@ -8,8 +8,8 @@
   "name":"obj_FinalScreen_2",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"rm_jogo",
+    "path":"folders/Objects/Mananger/rm_jogo.yy",
   },
   "parentObjectId":null,
   "persistent":false,
