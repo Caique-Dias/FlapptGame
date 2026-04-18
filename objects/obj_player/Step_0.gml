@@ -25,7 +25,7 @@ if(fly && can_fly){
 	image_index = 1
 	vspd = -fly_force
 	can_fly = false
-
+	audio_play_sound(snd_fly, 4, 0)
 }
 
 image_angle = -vspd * 5
